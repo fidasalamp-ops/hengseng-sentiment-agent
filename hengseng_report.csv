@@ -1,0 +1,6 @@
+ticker,asset_name,current_price,pred_n_plus_1,oos_mae,social_mentions,news_mentions,sentiment,sentiment_score,direction,position,support,resistance
+9988.HK,Alibaba Group,89.0,99.38,13.07,6,5,Bullish (0.511),0.511,Up,Long,79.5,101.5
+1299.HK,AIA Group,74.35,73.13,1.28,6,5,Bullish (0.426),0.426,Down,Short,73.0,79.5
+0005.HK,HSBC Holdings,130.5,135.09,4.24,6,5,Bullish (0.249),0.249,Up,Long,126.1,141.8
+3690.HK,Meituan,69.05,71.01,3.99,6,5,Bullish (0.21),0.21,Up,Long,61.05,74.7
+0700.HK,Tencent Holdings,359.2,393.38,29.8,6,5,Bullish (0.168),0.168,Up,Long,333.0,415.0
